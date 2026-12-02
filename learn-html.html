@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTML 처음 배우기</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <nav>
+    <a href="index.html">홈</a>
+    <a href="learn-html.html">HTML 배우기</a>
+    <a href="airport-words.html">공항 단어장</a>
+  </nav>
+
+
+  <h1>HTML 처음 배우기</h1>
+  <p>이 페이지 자체가 HTML로 만들어졌습니다. 브라우저에서 이 페이지를 우클릭 → "페이지 소스 보기"를 하면 코드를 직접 볼 수 있어요.</p>
+
+  <h2>목차</h2>
+  <ol>
+    <li><a href="#what">HTML이란?</a></li>
+    <li><a href="#tag">태그의 기본 규칙</a></li>
+    <li><a href="#skeleton">웹페이지의 기본 뼈대</a></li>
+    <li><a href="#text">글자 관련 태그</a></li>
+    <li><a href="#list">목록 만들기</a></li>
+    <li><a href="#link-img">링크와 이미지</a></li>
+    <li><a href="#table">표 만들기</a></li>
+    <li><a href="#input">입력창과 버튼</a></li>
+    <li><a href="#practice">직접 해보기</a></li>
+  </ol>
+
+  <hr>
+
+  <h2 id="what">1. HTML이란?</h2>
+  <p>HTML은 <b>HyperText Markup Language</b>의 줄임말입니다. 프로그래밍 언어가 아니라, 웹페이지의 <b>내용에 이름표를 붙이는 언어</b>입니다.</p>
+  <p>예를 들어 "이 글은 제목이야", "이 글은 문단이야", "이건 그림이야"라고 브라우저에게 알려주는 역할을 합니다.</p>
+
+  <hr>
+
+  <h2 id="tag">2. 태그의 기본 규칙</h2>
+  <p>HTML은 <b>태그</b>로 이루어져 있습니다. 태그는 꺾쇠(&lt; &gt;)로 감싼 이름표입니다. 대부분 <b>시작 태그</b>와 <b>끝 태그</b>가 짝을 이룹니다.</p>
+
+  <pre>&lt;p&gt;안녕하세요&lt;/p&gt;</pre>
+
+  <ul>
+    <li><code>&lt;p&gt;</code> : 시작 태그 (여기서부터 문단이야!)</li>
+    <li>안녕하세요 : 내용</li>
+    <li><code>&lt;/p&gt;</code> : 끝 태그 (문단 끝!) — 슬래시(/)가 붙습니다</li>
+  </ul>
+
+  <p>결과:</p>
+  <p>안녕하세요</p>
+
+  <h3>속성</h3>
+  <p>태그에는 추가 정보를 넣을 수 있는데, 이것을 <b>속성</b>이라고 합니다. 시작 태그 안에 <code>이름="값"</code> 형태로 씁니다.</p>
+  <pre>&lt;a href="https://www.google.com"&gt;구글&lt;/a&gt;</pre>
+  <p>여기서 <code>href</code>가 속성 이름이고, 이동할 주소가 값입니다.</p>
+
+  <hr>
+
+  <h2 id="skeleton">3. 웹페이지의 기본 뼈대</h2>
+  <p>모든 HTML 문서는 아래와 같은 뼈대를 가집니다.</p>
+
+<pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="ko"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;브라우저 탭에 보이는 제목&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  여기에 화면에 보일 내용을 씁니다.
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+
+  <table border="1">
+    <tr>
+      <th>태그</th>
+      <th>역할</th>
+    </tr>
+    <tr>
+      <td>&lt;!DOCTYPE html&gt;</td>
+      <td>"이 문서는 HTML이야"라고 선언</td>
+    </tr>
+    <tr>
+      <td>&lt;html&gt;</td>
+      <td>문서 전체를 감싸는 가장 큰 태그</td>
+    </tr>
+    <tr>
+      <td>&lt;head&gt;</td>
+      <td>화면에는 안 보이는 설정 정보 (제목, 글자 인코딩 등)</td>
+    </tr>
+    <tr>
+      <td>&lt;title&gt;</td>
+      <td>브라우저 탭에 표시되는 제목</td>
+    </tr>
+    <tr>
+      <td>&lt;body&gt;</td>
+      <td>화면에 실제로 보이는 모든 내용</td>
+    </tr>
+  </table>
+
+  <hr>
+
+  <h2 id="text">4. 글자 관련 태그</h2>
+
+  <h3>제목: h1 ~ h6</h3>
+  <p>숫자가 작을수록 큰 제목입니다.</p>
+<pre>&lt;h1&gt;가장 큰 제목&lt;/h1&gt;
+&lt;h2&gt;그다음 제목&lt;/h2&gt;
+&lt;h3&gt;그다음 제목&lt;/h3&gt;</pre>
+  <p>결과:</p>
+  <h1>가장 큰 제목</h1>
+  <h2>그다음 제목</h2>
+  <h3>그다음 제목</h3>
+
+  <h3>문단과 줄바꿈</h3>
+<pre>&lt;p&gt;첫 번째 문단입니다.&lt;/p&gt;
+&lt;p&gt;두 번째 문단입니다.&lt;br&gt;줄만 바꿨어요.&lt;/p&gt;</pre>
+  <p>결과:</p>
+  <p>첫 번째 문단입니다.</p>
+  <p>두 번째 문단입니다.<br>줄만 바꿨어요.</p>
+  <p><code>&lt;br&gt;</code>은 끝 태그가 없는 특별한 태그입니다.</p>
+
+  <h3>굵게, 기울임</h3>
+<pre>&lt;b&gt;굵은 글씨&lt;/b&gt;
+&lt;i&gt;기울어진 글씨&lt;/i&gt;
+&lt;u&gt;밑줄 글씨&lt;/u&gt;</pre>
+  <p>결과: <b>굵은 글씨</b> / <i>기울어진 글씨</i> / <u>밑줄 글씨</u></p>
+
+  <h3>구분선</h3>
+  <p><code>&lt;hr&gt;</code>을 쓰면 가로줄이 그어집니다. 이 페이지의 각 항목 사이에 있는 선이 바로 그것입니다.</p>
+
+  <hr>
+
+  <h2 id="list">5. 목록 만들기</h2>
+
+  <h3>순서 없는 목록 (ul)</h3>
+<pre>&lt;ul&gt;
+  &lt;li&gt;사과&lt;/li&gt;
+  &lt;li&gt;바나나&lt;/li&gt;
+&lt;/ul&gt;</pre>
+  <p>결과:</p>
+  <ul>
+    <li>사과</li>
+    <li>바나나</li>
+  </ul>
+
+  <h3>순서 있는 목록 (ol)</h3>
+<pre>&lt;ol&gt;
+  &lt;li&gt;일어나기&lt;/li&gt;
+  &lt;li&gt;세수하기&lt;/li&gt;
+&lt;/ol&gt;</pre>
+  <p>결과:</p>
+  <ol>
+    <li>일어나기</li>
+    <li>세수하기</li>
+  </ol>
+
+  <p><b>ul</b> = Unordered List, <b>ol</b> = Ordered List, <b>li</b> = List Item(목록 항목)입니다.</p>
+
+  <hr>
+
+  <h2 id="link-img">6. 링크와 이미지</h2>
+
+  <h3>링크 (a)</h3>
+<pre>&lt;a href="https://www.naver.com"&gt;네이버로 가기&lt;/a&gt;</pre>
+  <p>결과: <a href="https://www.naver.com">네이버로 가기</a></p>
+
+  <h3>이미지 (img)</h3>
+<pre>&lt;img src="그림파일.jpg" alt="그림 설명"&gt;</pre>
+  <ul>
+    <li><code>src</code> : 이미지 파일의 위치</li>
+    <li><code>alt</code> : 이미지를 못 불러올 때 대신 보여줄 설명</li>
+  </ul>
+  <p>이미지 파일을 이 HTML 파일과 같은 폴더에 두고, 파일 이름을 <code>src</code>에 쓰면 됩니다. <code>&lt;img&gt;</code>도 끝 태그가 없습니다.</p>
+
+  <hr>
+
+  <h2 id="table">7. 표 만들기</h2>
+<pre>&lt;table border="1"&gt;
+  &lt;tr&gt;
+    &lt;th&gt;이름&lt;/th&gt;
+    &lt;th&gt;나이&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;철수&lt;/td&gt;
+    &lt;td&gt;20&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</pre>
+  <p>결과:</p>
+  <table border="1">
+    <tr>
+      <th>이름</th>
+      <th>나이</th>
+    </tr>
+    <tr>
+      <td>철수</td>
+      <td>20</td>
+    </tr>
+  </table>
+  <ul>
+    <li><b>table</b> : 표 전체</li>
+    <li><b>tr</b> : 가로 한 줄 (Table Row)</li>
+    <li><b>th</b> : 제목 칸 (Table Header)</li>
+    <li><b>td</b> : 일반 칸 (Table Data)</li>
+  </ul>
+
+  <hr>
+
+  <h2 id="input">8. 입력창과 버튼</h2>
+<pre>&lt;input type="text" placeholder="이름을 입력하세요"&gt;
+&lt;button&gt;확인&lt;/button&gt;</pre>
+  <p>결과 (직접 입력해 보세요):</p>
+  <input type="text" placeholder="이름을 입력하세요">
+  <button>확인</button>
+  <p>참고: 버튼을 눌러도 아무 일도 일어나지 않습니다. 버튼이 동작하게 하려면 JavaScript라는 다른 언어가 필요합니다. HTML은 "버튼이 여기 있다"까지만 알려줍니다.</p>
+
+  <hr>
+
+  <h2 id="practice">9. 직접 해보기</h2>
+  <ol>
+    <li>바탕화면의 <b>my-first-web</b> 폴더에서 <b>index.html</b>을 VS Code로 엽니다.</li>
+    <li><code>&lt;p&gt;</code> 안의 글자를 원하는 문장으로 바꿔 봅니다.</li>
+    <li>저장(Ctrl + S)합니다.</li>
+    <li>브라우저에서 새로고침(F5)을 눌러 바뀐 것을 확인합니다.</li>
+    <li>이 페이지에서 배운 태그(표, 링크, 목록 등)를 하나씩 추가해 봅니다.</li>
+  </ol>
+
+  <h3>자주 하는 실수</h3>
+  <ul>
+    <li>끝 태그(<code>&lt;/p&gt;</code>)를 빼먹는 것</li>
+    <li>속성 값의 따옴표(<code>"</code>)를 빼먹는 것</li>
+    <li>수정 후 저장을 안 하고 새로고침하는 것</li>
+    <li>한글이 깨질 때 → <code>&lt;meta charset="UTF-8"&gt;</code>이 있는지 확인</li>
+  </ul>
+
+  <p>수고하셨습니다! 이제 HTML의 기본은 모두 배웠습니다. 🎉</p>
+
+</body>
+</html>
